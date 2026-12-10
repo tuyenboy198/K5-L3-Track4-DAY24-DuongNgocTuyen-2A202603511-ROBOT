@@ -1,6 +1,6 @@
 # Báo cáo Day 24 · Robot
 
-- **Họ tên:** Duong Ngoc Tuyen · **MSSV:** 2A202603511 · **Nhánh chính:** Robot
+- **Họ tên:** Dương Ngọc Tuyên · **MSSV:** 2A202603511 · **Nhánh chính:** Robot
 - **Môi trường:** Python 3.12.10, NumPy 2.5.5, pytest 9.2.0 (venv trong `src/robot/.venv`, Windows 11).
 - **Commit khi chạy thí nghiệm:** `4a4051f` (HEAD của starter, lời giải trong working tree có fingerprint `solution_sha = 3f0e0bc35f9f`, xem cột `solution_sha` trong `results/runs.csv`).
 - **Commit chẩn đoán trước reveal:** `be6b48f` (`docs: record diagnosis before reveal`, 2026-12-10 11:40:43 +07:00), chứa `robot_lab/solution.py`, `results.json` (đã có `diagnose`, chưa có `reveal`) và `results/`.
